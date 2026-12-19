@@ -28,6 +28,7 @@ thread-db-assignment/
 ├── db.properties              (tidak ikut ke git)
 ├── lib/mysql-connector-j.jar
 ├── run.sh
+├── run.bat
 └── src/
     ├── model/Siswa.java
     ├── dao/DBUtil.java
@@ -53,6 +54,14 @@ thread-db-assignment/
 cd /home/fyze/Projects/thread-db-assignment
 ./run.sh
 ```
+
+**Lewat Windows (cmd):**
+
+```bat
+run.bat
+```
+
+atau klik dua kali `run.bat` di File Explorer. Pastikan JDK (`javac` dan `java`) sudah ada di `PATH`.
 
 **Lewat VS Code:**
 1. Buka folder `thread-db-assignment`.
